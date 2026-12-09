@@ -8,5 +8,6 @@ test('basics', async (t) => {
   t.plan(2);
   t.same(typeof apd, 'function');
   t.same(Object.keys(apd).sort(), [
+    'maybeRedundantWithDefault',
   ]);
 });

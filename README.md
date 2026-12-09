@@ -18,7 +18,12 @@ This module exports one function:
 ### autoPreferDefaultExport(imported)
 
 If `imported` is an object with only one property, named `default`,
-returns `imported.default`, else returns `imported`.
+and it is not `undefined`, returns `imported.default`.
+Else returns `imported`.
+
+* v0.1.4+: Property `imported['module.exports']` is ignored if it is
+  strictly equal to `imported.default`.
+
 
 
 
